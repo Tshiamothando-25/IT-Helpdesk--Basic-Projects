@@ -9,7 +9,7 @@
 ## Issue
 User reported that they forgot their password and could not log into their account.
 
-![Login failed](login-failed.jpg)
+![Login failed](login-failed.jpeg)
 
 ## Steps Taken
 1. Created ticket in Spiceworks with user details
@@ -20,7 +20,7 @@ User reported that they forgot their password and could not log into their accou
 
 ![Password reset](password-reset.png)
 
-![Login successful](login-successful.jpg)
+![Login successful](login-successful.jpeg)
 
 ## Solution
 Password reset completed. User confirmed login works. Ticket closed.
