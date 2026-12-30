@@ -33,6 +33,8 @@ Connectivity restored after troubleshooting. User confirmed browsing works. Tick
 
 ### 2. IP Configuration - ipconfig /all
 ![IP Config](ipconfig-all.jpeg)
+![IP Config](ipconfig-all2.jpeg)
+
 
 ### 3. Ping Gateway - 192.168.0.1
 ![Ping Gateway](ping-gateway.jpeg)
