@@ -1,28 +1,38 @@
 # Project 01 - Password Reset
 
-## Ticket Summary:
-- Ticket: #3 - Password Reset / User Locked Outm
-- System: Spiceworks Help Desk
-- Priority: High
+## Ticket Summary
+- **Ticket:** 3 - Password Reset / User Locked Out
+- **System:** Spiceworks Help Desk
+- **Priority:** High
+- **User:** Thabo Mokoena
 
-## Issue:
+## Issue
 User reported that they forgot their password and could not log into their account.
 
-## Steps Taken:
+![Login failed](login-failed.jpg)
+
+## Steps Taken
 1. Created ticket in Spiceworks with user details
 2. Verified user identity
-3. Reset password 
-4. Confirmed user could log in successfully
+3. Reset password using Command Prompt
+4. Confirmed user could log in successfully with the temporary password
 5. Documented resolution and closed ticket
 
-## Solution:
+![Password reset](password-reset.jpg)
+
+![Login successful](login-successful.jpg)
+
+## Solution
 Password reset completed. User confirmed login works. Ticket closed.
 
-## Skills Demonstrated:
+![Ticket closed](ticket-closed.jpg)
+
+## Skills Demonstrated
 - Ticket creation and documentation
 - Identity verification
+- Windows user account management
 - User communication
-- Follow-up and closure
+- Follow-up 
 
-## Evidence:
-Screenshots of ticket creation, assignment, and closed status are in this folder.
+## Evidence
+Screenshots above show the login error, password reset, successful login, and closed ticket.
