@@ -23,4 +23,15 @@ Created a shared folder on Windows 11 and configured permissions so users can vi
 - Least-privilege access control
 
 ## Evidence:
-Screenshots of folder creation, sharing settings, permissions, and network access are in this folder.
+
+### 1. Finance-Shared Folder Created
+![Finance Shared Folder](finance-shared-folder.png)
+
+### 2. Share Permissions - Owner
+![Share Permissions](share-permissions.png)
+
+### 3. Folder Is Shared
+![Folder Is Shared](folder-shared.png)
+
+### 4. Tested Access via Run - \\TSHIAMO\Finance-Shared
+![Run Open Shared Folder](run-open-shared-folder.png)
