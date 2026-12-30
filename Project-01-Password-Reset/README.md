@@ -18,14 +18,14 @@ User reported that they forgot their password and could not log into their accou
 4. Confirmed user could log in successfully with the temporary password
 5. Documented resolution and closed ticket
 
-![Password reset](password-reset.jpg)
+![Password reset](password-reset.png)
 
 ![Login successful](login-successful.jpg)
 
 ## Solution
 Password reset completed. User confirmed login works. Ticket closed.
 
-![Ticket closed](ticket-closed.jpg)
+![Ticket closed](ticket-closed.png)
 
 ## Skills Demonstrated
 - Ticket creation and documentation
