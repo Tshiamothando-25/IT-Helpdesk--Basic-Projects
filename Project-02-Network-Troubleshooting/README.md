@@ -23,8 +23,25 @@ Connectivity restored after troubleshooting. User confirmed browsing works. Tick
 ## Skills Demonstrated:
 - Basic network troubleshooting
 - Command Prompt tool: ipconfig, ping
-- DNS ,connectivity fault isolation
+- DNS, connectivity fault isolation
 - Ticket documentation
 
 ## Evidence:
-Screenshots of ticket and ipconfig / ping results are in this folder.
+
+### 1. Ticket #4 Closed
+![Ticket Closed](ticket-closed.jpeg)
+
+### 2. IP Configuration - ipconfig /all
+![IP Config](ipconfig-all.jpeg)
+
+### 3. Ping Gateway - 192.168.0.1
+![Ping Gateway](ping-gateway.jpeg)
+
+### 4. Ping Google DNS - 8.8.8.8
+![Ping Google DNS](ping-google-dns.jpeg)
+
+### 5. Ping DNS Test - google.com
+![Ping DNS](ping-dns-google.jpeg)
+
+### 6. Flush DNS Fix
+![Flush DNS](ipconfig-flushdns.jpeg)
